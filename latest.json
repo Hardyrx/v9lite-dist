@@ -1,7 +1,7 @@
 {
- "versao": "2.5.13",
+ "versao": "2.5.14",
  "arquivo": "pacote.v9l",
- "sha256": "b0896585b91e07fac1e93e21c343fc9b9a7d61f510663820575ed6737421dc0b",
+ "sha256": "c2c14e63fd2c46f79f7a8355bbab8721f50c9196722016bc48705fd6e4a78273",
  "plataformas": [
   "mac",
   "windows"
